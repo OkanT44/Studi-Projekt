@@ -1,0 +1,19 @@
+.unity-text-element--inner-input-field-component--vertical {
+    min-height: 100%;
+}
+
+.unity-text-element--inner-input-field-component--vertical-horizontal {
+    min-height: 100%;
+}
+
+.unity-text-element--inner-input-field-component--scroll-view {
+    flex-shrink: 0;
+    padding-right: var(--simulator-padding);
+    min-width: 100%;
+}
+
+.unity-text-element--inner-input-field-component {
+    flex-shrink: 0;
+    padding-right: var(--simulator-padding);
+    flex-grow: 1;
+}

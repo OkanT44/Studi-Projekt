@@ -1,0 +1,126 @@
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Axis.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/BaseField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/BoundsField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/BoundsIntField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Button.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/CollectionView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/CompositeField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/DoubleField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Dropdown.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/EnumField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/EnumFlagsField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/FloatField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Foldout.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/IntegerField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Label.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/ListView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/LongField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/MinMaxSlider.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/MultiColumnHeader.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/MultiColumnView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Plot.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/PopupField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/ProgressBar.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/RadioButton.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/RadioButtonGroup.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Scroller.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/ScrollView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Slider.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Tab.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/TabView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/TextElement.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/TextField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Toggle.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/Tooltip.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/TreeView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/TwoPaneSplitView.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/UnsignedIntegerField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/UnsignedLongField.uss");
+@import url("/Assets/_Simulator/Core/UI/StyleSheets/BasicControls/ViewBox.uss");
+
+:root {
+    /* Workaround to change the scroll speed of scroll views as described in https://forum.unity.com/threads/listview-mousewheel-scrolling-speed.1167404/#post-7495334. */
+    --unity-metrics-single_line-height: 100px;
+    font-size: 13px;
+    -unity-font-definition: url("../Fonts/ConsolaMono.ttf");
+    color: var(--simulator-text-color);
+}
+
+/****************************************************************************************************
+ * Simulator color palette.                                                                         *
+ ****************************************************************************************************/
+:root {
+    --simulator-text-color: hsl(0, 0%, 80%);
+    --simulator-text-hover-color: hsl(0, 0%, 100%);
+    --simulator-text-focus-color: rgb(78, 142, 239);
+    --simulator-text-selection-color: rgba(78, 142, 239, 0.5);
+
+    --simulator-background-primary-color: hsl(0, 0%, 22%);
+    --simulator-background-secondary-color: hsl(0, 0%, 27%);
+    --simulator-background-tertiary-color: hsl(0, 0%, 25%);
+    --simulator-background-hover-color: hsl(0, 0%, 35%);
+    --simulator-background-focus-color: rgb(78, 142, 239);
+    --simulator-border-color: var(--simulator-convex-control-border-color);
+    --simulator-background-almost-opaque-color: rgba(0, 0, 0, 0.9);
+    --simulator-background-almost-transparent-color: rgba(0, 0, 0, 0.1);
+
+    /* Concave controls are controls that appear to be inset into the background element.
+     * In terms of color, they are usually darker than the color of the background, giving the appearance
+     * of being embedded in the background element and therefore receiving less light.
+     */
+    --simulator-concave-control-color: hsl(0, 0%, 16%);
+    --simulator-concave-control-hover-color: hsl(0, 0%, 14%);
+    --simulator-concave-control-border-light-color: hsl(0, 0%, 13%);
+    --simulator-concave-control-border-dark-color: hsl(0, 0%, 5%);
+    --simulator-concave-control-border-color: var(--simulator-concave-control-border-dark-color) var(--simulator-concave-control-border-light-color) var(--simulator-concave-control-border-light-color) var(--simulator-concave-control-border-light-color);
+
+    /* Convex controls are controls that appear to be protruding from the background element.
+     * In terms of color, they are usually lighter than the color of the background, giving the appearance
+     * of being extended outwards towards the viewer and therefore receiving more light.
+     */
+    --simulator-convex-control-color: hsl(0, 0%, 32%);
+    --simulator-convex-control-hover-color: hsl(0, 0%, 37%);
+    --simulator-convex-control-border-light-color: hsl(0, 0%, 19%);
+    --simulator-convex-control-border-dark-color: hsl(0, 0%, 14%);
+    --simulator-convex-control-border-color: var(--simulator-convex-control-border-light-color) var(--simulator-convex-control-border-light-color) var(--simulator-convex-control-border-dark-color) var(--simulator-convex-control-border-light-color);
+}
+
+/****************************************************************************************************
+ * Simulator cursors.                                                                               *
+ ****************************************************************************************************/
+:root {
+    /* Cursors are specified as a texture plus a 2-dimensional offset in pixel coordinates
+     * from the top left of the texture to specify the hotspot of the cursor.
+     */
+    --simulator-horizontal-resize-cursor: url("../../Art/Textures/Cursors/HorizontalResize.png") 16 16;
+    --simulator-vertical-resize-cursor: url("../../Art/Textures/Cursors/VerticalResize.png") 16 16;
+    --simulator-diagonal-resize-cursor: url("../../Art/Textures/Cursors/DiagonalResize.png") 16 16;
+    --simulator-flipped-diagonal-resize-cursor: url("../../Art/Textures/Cursors/FlippedDiagonalResize.png") 16 16;
+    --simulator-beam-cursor: url("../../Art/Textures/Cursors/Beam.png") 16 16;
+    --simulator-link-cursor: url("../../Art/Textures/Cursors/Link.png") 12 7;
+    --simulator-move-cursor: url("../../Art/Textures/Cursors/Move.png") 16 16;
+}
+
+/****************************************************************************************************
+ * Simulator layout variables.                                                                      *
+ ****************************************************************************************************/
+:root {
+    --simulator-margin: 2px;
+    --simulator-padding: 2px;
+}
+
+.unity-disabled {
+    opacity: 0.5;
+}
+
+.unity-hidden {
+    display: none;
+}
+
+.unity-ui-document__root {
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    right: 0px;
+    left: 0px;
+}

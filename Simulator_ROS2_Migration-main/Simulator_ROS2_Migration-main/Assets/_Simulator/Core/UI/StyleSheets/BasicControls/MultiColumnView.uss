@@ -1,0 +1,30 @@
+.unity-multi-column-view__header-container {
+    border-color: var(--simulator-convex-control-border-color);
+    border-width: 1px 0px 1px 0px;
+    overflow: hidden;
+}
+
+.unity-multi-column-view__row-container {
+    flex-direction: row;
+    padding: 0px 1px 0px 0px;
+}
+
+.unity-multi-column-view__cell {
+    padding-left: var(--simulator-padding);
+    padding-right: var(--simulator-padding);
+    flex-shrink: 0;
+    overflow: hidden;
+    border-color: var(--simulator-border-color);
+    border-width: 0px 0px 0px 1px;
+}
+
+.unity-multi-column-view__cell>* {
+    flex-grow: 1;
+}
+
+MultiColumnListView>.unity-foldout>.unity-collection-view__scroll-view,
+MultiColumnListView>.unity-scroll-view {
+    border-color: var(--simulator-border-color);
+    border-right-width: 1px;
+    border-bottom-width: 1px;
+}

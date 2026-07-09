@@ -1,0 +1,43 @@
+.unity-toggle__label {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.unity-toggle__label:enabled,
+.unity-toggle__input:enabled {
+    cursor: var(--simulator-link-cursor);
+}
+
+.unity-toggle__input {
+    flex-direction: row;
+    flex-basis: auto;
+}
+
+.unity-toggle__checkmark {
+    background-image: none;
+    padding-top: 0px;
+    width: 24px;
+    height: 24px;
+    flex: 0 0 auto;
+    align-self: center;
+    background-color: var(--simulator-concave-control-color);
+    border-color: var(--simulator-concave-control-border-color);
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    border-width: 1px;
+}
+
+.unity-toggle:enabled:hover>.unity-toggle__input>.unity-toggle__checkmark {
+    background-color: var(--simulator-concave-control-hover-color);
+}
+
+.unity-toggle>.unity-toggle__input:checked>.unity-toggle__checkmark {
+    background-image: url("../../../Art/Textures/Icons/check.asset");
+}
+
+.unity-toggle>.unity-toggle__input:checked>.unity-toggle__checkmark.unity-toggle__mixed-values {
+    background-image: url("../../../Art/Textures/Icons/check-dash.asset");
+}
+
+.unity-toggle__text {
+    align-self: center;
+}

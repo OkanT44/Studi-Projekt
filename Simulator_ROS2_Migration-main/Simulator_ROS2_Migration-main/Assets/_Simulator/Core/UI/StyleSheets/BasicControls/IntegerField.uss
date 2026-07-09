@@ -1,0 +1,3 @@
+.unity-integer-field__label:enabled {
+    cursor: var(--simulator-horizontal-resize-cursor);
+}

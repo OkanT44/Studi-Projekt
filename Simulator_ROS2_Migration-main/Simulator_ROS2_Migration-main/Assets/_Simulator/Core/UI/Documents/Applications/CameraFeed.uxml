@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Simulator.Core.UI.TabView>
+        <Simulator.Core.UI.Tab tab-name="Color Image">
+            <ui:Image name="simulator-camera-feed__color-image" />
+        </Simulator.Core.UI.Tab>
+        <Simulator.Core.UI.Tab tab-name="Depth Image">
+            <ui:Image name="simulator-camera-feed__depth-image" />
+        </Simulator.Core.UI.Tab>
+    </Simulator.Core.UI.TabView>
+</ui:UXML>

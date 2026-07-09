@@ -1,0 +1,24 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Simulator.Core.UI.TabView>
+        <Simulator.Core.UI.Tab tab-name="General">
+            <ui:Button text="Exit Simulator" name="simulator-settings__general__exit" />
+        </Simulator.Core.UI.Tab>
+        <Simulator.Core.UI.Tab tab-name="Video">
+            <ui:DropdownField label="Resolution:" name="simulator-settings__video__resolution" />
+            <ui:EnumField label="Screen Mode:" type="UnityEngine.FullScreenMode, UnityEngine.CoreModule" name="simulator-settings__video__screen-mode" value="ExclusiveFullScreen" />
+            <ui:VisualElement style="background-color: rgba(0, 0, 0, 0); flex-direction: row;">
+                <ui:Button text="Apply" name="simulator-settings__video__apply" style="flex-grow: 1;" />
+                <ui:Button text="Discard" name="simulator-settings__video__discard" style="flex-grow: 1;" />
+            </ui:VisualElement>
+        </Simulator.Core.UI.Tab>
+        <Simulator.Core.UI.Tab tab-name="Key Bindings">
+            <ui:DropdownField label="Input Category" name="simulator-settings__key-bindings__input-category" />
+            <ui:MultiColumnListView name="simulator-settings__key-bindings__bindings">
+                <ui:Columns>
+                    <ui:Column name="action" title="Action" stretchable="true" />
+                    <ui:Column name="binding" title="Binding" stretchable="true" />
+                </ui:Columns>
+            </ui:MultiColumnListView>
+        </Simulator.Core.UI.Tab>
+    </Simulator.Core.UI.TabView>
+</ui:UXML>

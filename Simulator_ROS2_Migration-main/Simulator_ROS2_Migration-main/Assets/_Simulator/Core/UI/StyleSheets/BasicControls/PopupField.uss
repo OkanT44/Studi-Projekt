@@ -1,0 +1,40 @@
+.unity-base-popup-field__input {
+    border-radius: 0px;
+    -unity-text-align: middle-left;
+    flex: 1 0 auto;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: var(--simulator-convex-control-color);
+    border-color: var(--simulator-convex-control-border-color);
+    border-width: 1px;
+    padding-left: 6px;
+    flex-direction: row;
+    min-width: 55px;
+}
+
+/* Styling possible interactions correctly in all cases is not possible at the moment:
+       - https://forum.unity.com/threads/cannot-style-unity-enum-field__input-hover-because-pickingmode-equals-ignore.1457968/ */
+.unity-base-popup-field:enabled:hover>.unity-base-popup-field__input {
+    background-color: var(--simulator-convex-control-hover-color);
+}
+
+.unity-base-popup-field__label:enabled,
+.unity-base-popup-field:enabled {
+    cursor: var(--simulator-link-cursor);
+}
+
+.unity-base-popup-field__arrow {
+    background-image: url("../../../Art/Textures/Icons/dropdown-arrow.asset");
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    width: 10px;
+    height: 10px;
+    margin-right: 6px;
+    align-self: center;
+}
+
+.unity-base-popup-field__text {
+    overflow: hidden;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+    flex-grow: 1;
+}

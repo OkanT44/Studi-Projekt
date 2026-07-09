@@ -1,0 +1,4 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Simulator/Core/UI/StyleSheets/OS/TaskbarItem.uss?fileID=7433441132597879392&amp;guid=6c5efdb0e3f287f4b98d42e94e09f3cc&amp;type=3#TaskbarItem" />
+    <ui:Button name="simulator-taskbar-item__button" />
+</ui:UXML>

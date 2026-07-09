@@ -1,0 +1,38 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Toggle label="Enabled" name="simulator-visual-element-gallery__enabled" />
+    <ui:ScrollView>
+        <ui:Label tabindex="-1" text="Label" display-tooltip-when-elided="true" />
+        <ui:Button text="Button" display-tooltip-when-elided="true" />
+        <ui:Toggle label="Toggle" />
+        <ui:Scroller high-value="100" direction="Horizontal" value="42" />
+        <ui:TextField picking-mode="Ignore" label="Text Field" value="filler text" />
+        <ui:Foldout text="Foldout">
+            <ui:Slider picking-mode="Ignore" label="Slider" value="42" high-value="100" />
+            <ui:SliderInt picking-mode="Ignore" label="SliderInt" value="42" high-value="100" />
+            <ui:MinMaxSlider picking-mode="Ignore" label="Min/Max Slider" min-value="10" max-value="12" low-limit="-10" high-limit="40" />
+        </ui:Foldout>
+        <ui:ProgressBar value="22" title="my-progress" />
+        <ui:DropdownField label="Popup" index="-1" choices="A, B, C" />
+        <ui:EnumField label="Enum" type="UnityEngine.TextAlignment, UnityEngine.TextRenderingModule" value="Center" />
+        <Simulator.Core.UI.EnumFlagsField type="UnityEngine.UIElements.TextOverflow, UnityEngine.UIElementsModule" label="Enum Flags" />
+        <ui:RadioButton label="Radio Button" />
+        <ui:RadioButtonGroup label="Radio Button Group" value="-1" choices="A,BB,CCC" />
+        <ui:IntegerField label="Integer Field" value="42" />
+        <ui:FloatField label="Float Field" value="42.2" />
+        <ui:LongField label="Long Field" value="42" />
+        <ui:DoubleField label="Double Field" value="42.2" />
+        <ui:Hash128Field label="Hash128 Field" value="885eea9fcca73bdadde4ecd6a3af1312" />
+        <ui:Vector2Field label="Vec2 Field" />
+        <ui:Vector3Field label="Vec3 Field" />
+        <ui:Vector4Field label="Vec4 Field" />
+        <ui:RectField label="Rect" />
+        <ui:BoundsField label="Bounds" />
+        <ui:UnsignedIntegerField label="Unsigned Integer Field" value="42" />
+        <ui:UnsignedLongField label="Unsigned Long Field" value="42" />
+        <ui:Vector2IntField label="Vector2Int" />
+        <ui:Vector3IntField label="Vector3Int" />
+        <ui:RectIntField label="RectInt" />
+        <ui:BoundsIntField label="BoundsInt" />
+        <ui:ListView focusable="true" show-foldout-header="true" show-add-remove-footer="true" show-border="true" show-alternating-row-backgrounds="All" header-title="Hello" reorderable="true" />
+    </ui:ScrollView>
+</ui:UXML>

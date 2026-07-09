@@ -1,0 +1,19 @@
+{
+    "name": "SimulatorEditor.Core",
+    "rootNamespace": "SimulatorEditor.Core",
+    "references": [
+        "GUID:f74eceb2ede046442a7c87818acf54dc",
+        "GUID:d8b63aba1907145bea998dd612889d6b"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

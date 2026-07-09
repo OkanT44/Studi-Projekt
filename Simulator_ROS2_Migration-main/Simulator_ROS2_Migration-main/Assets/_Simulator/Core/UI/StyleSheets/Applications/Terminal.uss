@@ -1,0 +1,7 @@
+#simulator-terminal__scroll-view {
+    background-color: var(--simulator-background-tertiary-color);
+    border-color: var(--simulator-border-color);
+    border-width: 1px;
+    margin: 2px;
+    padding: var(--simulator-padding);
+}

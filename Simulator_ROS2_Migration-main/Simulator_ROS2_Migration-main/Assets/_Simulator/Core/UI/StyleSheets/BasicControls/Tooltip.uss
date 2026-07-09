@@ -1,0 +1,5 @@
+#tooltip-element {
+    background-color: var(--simulator-background-almost-opaque-color);
+    border-radius: 5px;
+    padding: 5px;
+}

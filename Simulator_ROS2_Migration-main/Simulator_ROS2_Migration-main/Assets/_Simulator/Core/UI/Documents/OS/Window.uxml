@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Simulator/Core/UI/StyleSheets/OS/Window.uss?fileID=7433441132597879392&amp;guid=481276b635fe6a64d9e8a086a8e6fc8e&amp;type=3#Window" />
+    <ui:VisualElement name="simulator-operating-system__window-header">
+        <ui:Label tabindex="-1" text="Title" display-tooltip-when-elided="true" name="simulator-operating-system__window-title" />
+        <ui:Button name="simulator-operating-system__window__minimize">
+            <ui:VisualElement />
+        </ui:Button>
+        <ui:Button name="simulator-operating-system__window__close">
+            <ui:VisualElement />
+        </ui:Button>
+    </ui:VisualElement>
+    <ui:VisualElement name="simulator-operating-system__window__content-container" />
+    <ui:VisualElement name="simulator-operating-system__window-resize-handle" />
+</ui:UXML>

@@ -1,0 +1,37 @@
+.unity-base-field {
+    flex-direction: row;
+    margin: var(--simulator-margin);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.unity-base-field__label {
+    min-width: 150px;
+    padding: var(--simulator-padding);
+}
+
+.unity-base-field__input {
+    flex: 1 0 0;
+    overflow: hidden;
+    padding: var(--simulator-padding);
+}
+
+.unity-base-field__label--with-dragger {
+    cursor: initial;
+}
+
+.unity-base-field__label--mixed-value>.unity-base-text-field__input {
+    color: rgba(9, 9, 9, 0.5);
+}
+
+.unity-base-field__label--mixed-value>.unity-base-field__input {
+    color: rgba(9, 9, 9, 0.5);
+}
+
+.unity-base-field:enabled:focus>.unity-base-field__label {
+    color: var(--simulator-text-focus-color);
+}
+
+.unity-base-field__object:enabled:focus>.unity-base-field__label {
+    color: var(--simulator-text-focus-color);
+}

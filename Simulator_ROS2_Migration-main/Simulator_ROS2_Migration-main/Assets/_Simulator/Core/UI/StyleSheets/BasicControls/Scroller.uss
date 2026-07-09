@@ -1,0 +1,107 @@
+.unity-scroller--horizontal {
+    height: 24px;
+}
+
+.unity-scroller--vertical {
+    width: 24px;
+    margin-left: var(--simulator-margin);
+}
+
+.unity-scroller>.unity-scroller__low-button {
+    position: absolute;
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    border-width: 1px;
+    height: 24px;
+    width: 24px;
+}
+
+.unity-scroller>.unity-scroller__high-button {
+    position: absolute;
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    border-width: 1px;
+    height: 24px;
+    width: 24px;
+}
+
+.unity-scroller--horizontal>.unity-scroller__low-button {
+    left: 0px;
+    background-image: url("../../../Art/Textures/Icons/arrow-left.asset");
+}
+
+.unity-scroller--horizontal>.unity-scroller__high-button {
+    right: 0px;
+    background-image: url("../../../Art/Textures/Icons/arrow-right.asset");
+}
+
+.unity-scroller--vertical>.unity-scroller__low-button {
+    top: 0px;
+    background-image: url("../../../Art/Textures/Icons/arrow-up.asset");
+}
+
+.unity-scroller--vertical>.unity-scroller__high-button {
+    bottom: 0px;
+    background-image: url("../../../Art/Textures/Icons/arrow-down.asset");
+}
+
+.unity-scroller>.unity-scroller__low-button:enabled:hover,
+.unity-scroller>.unity-scroller__high-button:enabled:hover {
+    -unity-background-image-tint-color: var(--simulator-text-hover-color);
+    cursor: var(--simulator-link-cursor);
+}
+
+.unity-scroller .unity-base-slider__tracker {
+    right: 0px;
+    left: 0px;
+    top: 0px;
+    bottom: 0px;
+    margin: 0px;
+    position: absolute;
+    background-color: red;
+    width: 100%;
+    height: 100%;
+}
+
+.unity-scroller--horizontal .unity-base-slider__tracker {
+    border-left-width: 0px;
+    border-top-width: 1px;
+    border-right-width: 0px;
+    border-bottom-width: 1px;
+}
+
+.unity-scroller--vertical .unity-base-slider__tracker {
+    border-left-width: 1px;
+    border-top-width: 0px;
+    border-right-width: 1px;
+    border-bottom-width: 0px;
+}
+
+.unity-scroller--horizontal .unity-base-slider__dragger {
+    margin: 0px;
+    border-color: transparent;
+    background-color: red;
+    top: 3px;
+    height: 18px;
+}
+
+.unity-scroller .unity-base-slider__dragger:enabled:hover {
+    background-color: var(--simulator-convex-control-hover-color);
+}
+
+.unity-scroller .unity-base-slider__dragger:active {
+    border-color: transparent;
+    background-color: red;
+}
+
+.unity-scroller--horizontal>.unity-scroller__slider {
+    flex: 1 0 0;
+    height: 24px;
+    margin: 0px 24px;
+    overflow: hidden;
+}
+
+.unity-scroller--vertical>.unity-scroller__slider {
+    flex: 1 0 0;
+    width: 24px;
+    margin: 24px 0px;
+    overflow: hidden;
+}

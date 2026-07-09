@@ -1,0 +1,50 @@
+.simulator-tab-view {
+    flex-grow: 1;
+}
+
+.simulator-tab-view__tab-button-container {
+    flex-direction: row;
+    margin: var(--simulator-margin) var(--simulator-margin) 0px var(--simulator-margin);
+    border-left-width: 1px;
+    border-color: var(--simulator-convex-control-border-color);
+}
+
+.simulator-tab-view__tab-button-container>.simulator-tab-view__tab-button {
+    margin: 0px;
+    border-left-width: 0px;
+    padding: var(--simulator-padding) 7px var(--simulator-padding) 7px;
+}
+
+.simulator-tab-view__tab-button-container>.simulator-tab-view__tab-button--active {
+    background-color: var(--simulator-background-primary-color);
+    border-bottom-color: var(--simulator-background-primary-color);
+}
+
+.simulator-tab-view__tab-button-container>.simulator-tab-view__tab-button--active:hover {
+    background-color: var(--simulator-background-primary-color);
+    cursor: var(--simulator-cursor);
+}
+
+.simulator-tab-view__tab-button-container__filler {
+    flex-grow: 1;
+    border-bottom-width: 1px;
+    border-color: var(--simulator-border-color);
+}
+
+.simulator-tab-view__tab-container {
+    background-color: var(--simulator-background-primary-color);
+    border-color: var(--simulator-border-color);
+    border-width: 0px 1px 1px 1px;
+    flex-grow: 1;
+    margin: 0px var(--simulator-margin) var(--simulator-margin) var(--simulator-margin);
+}
+
+.simulator-tab-view .simulator-tab-view__tab--inactive {
+    visibility: hidden;
+    max-height: 0px;
+    padding: 0px;
+}
+
+.simulator-tab-view__tab {
+    padding: var(--simulator-padding);
+}

@@ -1,0 +1,3 @@
+.simulator-tab {
+    flex-grow: 1;
+}

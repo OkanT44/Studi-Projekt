@@ -1,0 +1,4 @@
+[submodule "ros_tcp_endpoint"]
+	path = ros_tcp_endpoint
+	url = https://github.com/Unity-Technologies/ROS-TCP-Endpoint.git
+	branch = main

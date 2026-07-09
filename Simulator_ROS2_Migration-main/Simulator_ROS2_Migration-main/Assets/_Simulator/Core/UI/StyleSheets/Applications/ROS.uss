@@ -1,0 +1,18 @@
+.unity-multi-column-view__cell {
+    -unity-text-align: middle-left;
+}
+
+.unity-multi-column-header__column#enabled .unity-label {
+    -unity-text-align: middle-center;
+}
+
+.unity-multi-column-header__column#frequency .unity-label,
+.unity-multi-column-header__column#latency .unity-label,
+.unity-multi-column-view__cell>#frequency,
+.unity-multi-column-view__cell>#latency {
+    -unity-text-align: middle-right;
+}
+
+.unity-multi-column-view__cell .unity-toggle__input {
+    justify-content: center;
+}

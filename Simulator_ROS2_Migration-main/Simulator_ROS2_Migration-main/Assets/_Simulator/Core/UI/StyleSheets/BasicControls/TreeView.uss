@@ -1,0 +1,46 @@
+.unity-tree-view {
+    flex: 1 0 0;
+}
+
+.unity-tree-view__list-view {
+    flex: 1 0 0;
+}
+
+.unity-tree-view__item-toggle {
+    margin-left: 0px;
+    margin-right: 0px;
+    padding-right: 0px;
+}
+
+.unity-tree-view__item-toggle .unity-toggle__checkmark {
+    margin-top: 3px;
+    width: 16px;
+    height: 16px;
+}
+
+.unity-tree-view__item-toggle>.unity-toggle__input {
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.unity-tree-view__item>.unity-toggle:enabled:hover>.unity-toggle__input,
+.unity-tree-view__item>.unity-toggle:enabled:hover>.unity-toggle__input>.unity-toggle__checkmark {
+    background-color: transparent;
+}
+
+.unity-tree-view__item>.unity-toggle>.unity-toggle__input:checked>.unity-toggle__checkmark {
+    background-color: transparent;
+    background-image: url("../../../Art/Textures/Icons/arrow-down.asset");
+}
+
+.unity-tree-view__item {
+    flex-shrink: 0;
+}
+
+.unity-tree-view__item-indent {
+    flex-shrink: 0;
+}
+
+.unity-tree-view__item-content {
+    flex: 1 0 auto;
+}

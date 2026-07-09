@@ -1,0 +1,22 @@
+.unity-button {
+    border-radius: 0px;
+    -unity-text-align: middle-center;
+    flex: 0 0 auto;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: var(--simulator-convex-control-color);
+    border-color: var(--simulator-convex-control-border-color);
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    border-width: 1px;
+    margin: var(--simulator-margin);
+    padding: var(--simulator-padding);
+}
+
+.unity-button:enabled:hover {
+    background-color: var(--simulator-convex-control-hover-color);
+}
+
+.unity-button:enabled,
+.unity-button:enabled>* {
+    cursor: var(--simulator-link-cursor);
+}

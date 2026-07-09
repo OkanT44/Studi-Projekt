@@ -1,0 +1,24 @@
+.simulator-axis {
+    overflow: hidden;
+}
+
+.simulator-axis__label {
+    position: absolute;
+    -unity-text-align: lower-center;
+    max-width: 0px;
+    max-height: 0px;
+}
+
+.simulator-axis--horizontal {
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.simulator-axis--vertical {
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.simulator-axis--vertical>.simulator-axis__label {
+    rotate: 90deg;
+}

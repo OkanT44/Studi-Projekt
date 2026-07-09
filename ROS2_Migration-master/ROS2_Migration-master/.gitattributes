@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sh text eol=lf
+*.bash text eol=lf
+*.py text eol=lf
+*.dsv text eol=lf

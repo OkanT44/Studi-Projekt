@@ -1,0 +1,33 @@
+{
+    "files.associations": {
+        "*.tss": "css",
+        "*.uss": "css",
+        "*.uxml": "xml"
+    },
+    "C_Cpp.autoAddFileAssociations": false,
+    "C_Cpp.dimInactiveRegions": true,
+    "files.eol": "\n",
+    "files.exclude": {
+        "**/*.meta": true,
+        "**/*.vsconfig": true,
+        "[Aa]nalyzers/": true,
+        "[Ll]ibrary/": true,
+        "[Ll]ogs/": true,
+        "[Oo]bj/": true,
+        "[Pp]ackages/": true,
+        "[Pp]roject[Ss]ettings/": true,
+        "[Tt]emp/": true,
+        "[Uu]ser[Ss]ettings/": true,
+        "UI[Ee]lements[Ss]chema/": true,
+        "[Aa]ssets/[A-Za-z]*": true
+    },
+    "[csharp]": {
+        "editor.formatOnType": true,
+        "editor.maxTokenizationLineLength": 2500,
+        "editor.formatOnSave": true
+    },
+    "docker.languageserver.formatter.ignoreMultilineInstructions": true,
+    "dotnet.defaultSolution": "Simulator.sln",
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false
+}

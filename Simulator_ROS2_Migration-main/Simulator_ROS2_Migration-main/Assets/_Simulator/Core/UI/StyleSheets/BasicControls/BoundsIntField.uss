@@ -1,0 +1,7 @@
+.unity-bounds-int-field {
+    margin: 0px;
+}
+
+.unity-bounds-int-field__input {
+    padding: 0px 0px 0px var(--simulator-padding);
+}

@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Foldout text="Wheels">
+        <Simulator.Core.UI.EnumFlagsField name="simulator-vehicle-inspector__wheel__forces" type="Simulator.Core.Vehicle.Wheel+Forces, Simulator.Core" label="Forces:" tooltip="The forces to visualize." />
+        <ui:Slider label="Scaling:" value="0.5" high-value="1" name="simulator-vehicle-inspector__wheel__forces-scaling" show-input-field="true" tooltip="Scaling factor applied to the force visualization." />
+    </ui:Foldout>
+    <ui:Foldout text="IMU">
+        <Simulator.Core.UI.EnumFlagsField name="simulator-vehicle-inspector__imu__accelerations" label="Accelerations:" tooltip="The accelerations to visualize." type="Simulator.Core.Vehicle.IMU+Accelerations, Simulator.Core" />
+        <ui:Slider label="Scaling:" value="0.5" high-value="1" name="simulator-vehicle-inspector__imu__accelerations-scaling" show-input-field="true" tooltip="Scaling factor applied to the acceleration visualization." />
+    </ui:Foldout>
+    <ui:TextField label="Sprung Weight [kg]:" readonly="true" name="simulator-vehicle-inspector__sprung-weight" tooltip="The total weight supported by all wheels." />
+    <ui:Button text="Open Camera Feed" name="simulator-vehicle-inspector__camera-feed" />
+</ui:UXML>

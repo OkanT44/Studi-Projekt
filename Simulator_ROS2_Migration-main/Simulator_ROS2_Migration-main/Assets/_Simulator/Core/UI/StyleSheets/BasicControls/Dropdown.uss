@@ -1,0 +1,62 @@
+.unity-base-dropdown__container-outer {
+    position: absolute;
+}
+
+.unity-base-dropdown {
+    position: absolute;
+    flex-shrink: 0;
+}
+
+.unity-base-dropdown__container-inner {
+    position: relative;
+    background-color: var(--simulator-background-tertiary-color);
+    flex-direction: column;
+    overflow: visible;
+    padding: 4px 0px;
+    border-width: 0px 1px 1px 1px;
+    border-color: var(--simulator-border-color);
+}
+
+.unity-base-dropdown__item {
+    flex-direction: row;
+    -unity-text-align: middle-left;
+    min-width: 20px;
+    min-height: 20px;
+    padding: 0px 14px 0px 0px;
+}
+
+.unity-base-dropdown__item:enabled:hover {
+    background-color: var(--simulator-background-hover-color);
+    color: var(--simulator-text-hover-color);
+}
+
+.unity-base-dropdown__checkmark:enabled:hover {
+    -unity-background-image-tint-color: var(--simulator-text-hover-color);
+}
+
+.unity-base-dropdown__checkmark {
+    margin: 2px;
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    align-self: center;
+    background-image: url("../../../Art/Textures/Icons/check.asset");
+    -unity-background-image-tint-color: var(--simulator-text-color);
+}
+
+.unity-base-dropdown__item:checked>.unity-base-dropdown__checkmark {
+    visibility: visible;
+}
+
+.unity-base-dropdown__item>.unity-base-dropdown__checkmark {
+    visibility: hidden;
+}
+
+.unity-base-dropdown__item:enabled:hover>.unity-base-dropdown__checkmark {
+    -unity-background-image-tint-color: var(--simulator-text-hover-color);
+}
+
+.unity-base-dropdown__item:enabled:hover>.unity-base-dropdown__label {
+    color: var(--simulator-text-hover-color);
+}

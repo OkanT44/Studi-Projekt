@@ -1,0 +1,16 @@
+#simulator-application-database__entry {
+    flex-direction: row;
+}
+
+#simulator-application-database__entry-icon {
+    width: 32px;
+    height: 32px;
+    align-self: center;
+    -unity-background-scale-mode: scale-to-fit;
+    margin: 6px;
+}
+
+#simulator-application-database__entry-label {
+    -unity-text-align: middle-center;
+    flex-grow: 1;
+}

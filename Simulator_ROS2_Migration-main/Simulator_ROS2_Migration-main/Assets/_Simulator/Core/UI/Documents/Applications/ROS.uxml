@@ -1,0 +1,34 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Simulator/Core/UI/StyleSheets/Applications/ROS.uss?fileID=7433441132597879392&amp;guid=cb62012af04e58343a8ed37f938fe7e6&amp;type=3#ROS" />
+    <ui:ScrollView>
+        <ui:TextField label="IP:" value="127.0.0.1" name="simulator-ros__ip" tooltip="IP to connect to." />
+        <ui:IntegerField label="Port:" value="10000" name="simulator-ros__port" tooltip="Port used for ROS communication." />
+        <ui:Button text="Connect" name="simulator-ros__connect" />
+        <Simulator.Core.UI.TabView>
+            <Simulator.Core.UI.Tab tab-name="Publishers">
+                <ui:MultiColumnListView name="simulator-ros__publishers" selection-type="None" virtualization-method="DynamicHeight">
+                    <ui:Columns>
+                        <ui:Column name="enabled" title="Enabled" />
+                        <ui:Column name="topic" title="Topic" stretchable="true" />
+                        <ui:Column name="message-name" title="Message Name" stretchable="true" />
+                        <ui:Column name="frequency" title="Frequency [Hz]" stretchable="true" />
+                        <ui:Column name="latency" title="Latency [ms]" stretchable="true" />
+                    </ui:Columns>
+                </ui:MultiColumnListView>
+            </Simulator.Core.UI.Tab>
+            <Simulator.Core.UI.Tab tab-name="Subscribers">
+                <ui:MultiColumnListView name="simulator-ros__subscribers" selection-type="None" virtualization-method="DynamicHeight">
+                    <ui:Columns>
+                        <ui:Column name="enabled" title="Enabled" />
+                        <ui:Column name="topic" title="Topic" stretchable="true" />
+                        <ui:Column name="message-name" title="Message Name" stretchable="true" />
+                    </ui:Columns>
+                </ui:MultiColumnListView>
+            </Simulator.Core.UI.Tab>
+            <Simulator.Core.UI.Tab tab-name="Topics">
+                <ui:Button text="Update" name="simulator-ros__update-topics" />
+                <ui:TreeView name="simulator-ros__topics" show-border="true" />
+            </Simulator.Core.UI.Tab>
+        </Simulator.Core.UI.TabView>
+    </ui:ScrollView>
+</ui:UXML>

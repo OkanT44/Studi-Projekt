@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/_Simulator/Core/UI/StyleSheets/Applications/Terminal.uss?fileID=7433441132597879392&amp;guid=3e5c6b03a63d7c4458594caf905d7f29&amp;type=3#Terminal" />
+    <ui:ScrollView mode="VerticalAndHorizontal" name="simulator-terminal__scroll-view" style="flex-grow: 1;">
+        <ui:Label name="simulator-terminal__output" />
+        <ui:VisualElement name="simulator-terminal__output-end" style="flex-grow: 0; width: 0;" />
+    </ui:ScrollView>
+    <ui:TextField name="simulator-terminal__input" multiline="true" />
+</ui:UXML>

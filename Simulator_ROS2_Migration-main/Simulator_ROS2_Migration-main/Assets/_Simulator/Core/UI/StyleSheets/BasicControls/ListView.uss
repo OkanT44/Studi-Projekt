@@ -1,0 +1,68 @@
+.unity-list-view--with-header>.unity-foldout {
+    flex-grow: 1;
+}
+
+.unity-list-view--with-header.unity-collection-view {
+    margin: 0px;
+}
+
+.unity-list-view--with-header>.unity-foldout>.unity-foldout__content {
+    flex-grow: 1;
+    background-color: transparent;
+    border-width: 0px;
+}
+
+.unity-list-view__size-field {
+    position: absolute;
+    right: 0px;
+    max-width: 50px;
+    height: 28px;
+}
+
+.unity-list-view__empty-label {
+    height: 22px;
+    padding-left: 6px;
+    -unity-text-align: middle-left;
+}
+
+.unity-list-view__reorderable-item {
+    flex-shrink: 0;
+    flex-direction: row;
+}
+
+.unity-list-view__reorderable-handle {
+    min-width: 14px;
+    min-height: 16px;
+    justify-content: flex-start;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.unity-list-view__footer {
+    border-color: var(--simulator-convex-control-border-color);
+    flex-direction: row-reverse;
+    flex-shrink: 0;
+    align-self: flex-end;
+    justify-content: center;
+    border-bottom-width: 1px;
+    border-right-width: 1px;
+    border-left-width: 1px;
+}
+
+.unity-list-view__footer>.unity-button {
+    background-color: var(--simulator-convex-control-color);
+    border-width: 0px;
+    -unity-font-style: bold;
+    font-size: 18px;
+    margin: 0px;
+    width: 28px;
+}
+
+.unity-list-view__item:enabled:hover {
+    background-color: var(--simulator-background-hover-color);
+}
+
+.unity-list-view__item:enabled:checked,
+.unity-list-view__item:enabled:hover:checked {
+    background-color: var(--simulator-background-focus-color);
+}

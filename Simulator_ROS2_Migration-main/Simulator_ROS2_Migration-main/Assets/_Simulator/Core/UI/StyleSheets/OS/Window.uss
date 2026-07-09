@@ -1,0 +1,75 @@
+#simulator-operating-system__window {
+    position: absolute;
+    border-width: 1px;
+    border-color: var(--simulator-border-color);
+}
+
+#simulator-operating-system__window-header {
+    background-color: var(--simulator-background-primary-color);
+    padding: 2px 0 2px 4px;
+    flex-direction: row;
+    padding-right: 2px;
+}
+
+#simulator-operating-system__window-title {
+    flex-grow: 1;
+    align-self: center;
+}
+
+#simulator-operating-system__window__minimize {
+    height: 20px;
+    width: 20px;
+    align-self: center;
+    margin-right: 2px;
+}
+
+#simulator-operating-system__window__minimize>* {
+    margin: 2px;
+    flex-grow: 1;
+    translate: 0px 5px;
+    background-image: url("../../../Art/Textures/OS/HorizontalBar.png");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: var(--simulator-text-color);
+}
+
+#simulator-operating-system__window__close {
+    height: 20px;
+    width: 20px;
+    align-self: center;
+}
+
+#simulator-operating-system__window__close>* {
+    margin: 2px;
+    flex-grow: 1;
+    background-image: url("../../../Art/Textures/OS/Cross.png");
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: var(--simulator-text-color);
+}
+
+#simulator-operating-system__window__content-container {
+    background-color: var(--simulator-background-secondary-color);
+    flex-grow: 1;
+    padding: 2px;
+    overflow: hidden;
+}
+
+#simulator-operating-system__window__content-container>* {
+    flex-grow: 1;
+}
+
+#simulator-operating-system__window-resize-handle {
+
+    cursor: var(--simulator-diagonal-resize-cursor);
+    flex-grow: 0;
+    width: 10px;
+    height: 10px;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    background-image: url("../../../Art/Textures/OS/RightTriangle.png");
+    -unity-background-image-tint-color: var(--simulator-text-color);
+}
+
+#simulator-operating-system__window-resize-handle:hover {
+    -unity-background-image-tint-color: var(--simulator-text-hover-color);
+}

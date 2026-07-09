@@ -1,0 +1,4 @@
+.simulator-view-box {
+    overflow: hidden;
+    flex-grow: 1;
+}

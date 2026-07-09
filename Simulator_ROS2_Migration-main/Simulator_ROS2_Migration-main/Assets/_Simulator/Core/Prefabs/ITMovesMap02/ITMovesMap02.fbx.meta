@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: 4fc78e7d599f3be45947b394bd433b1f
+ModelImporter:
+  serializedVersion: 20200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BarredArea
+    second: {fileID: 2100000, guid: 068bdf9d0bf5d3d46a9791320be8485e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Ground
+    second: {fileID: 2100000, guid: 5168625333e2cbf4aa764b9d0fb676b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GroundOuterLine
+    second: {fileID: 2100000, guid: e839b4e5c8c8e7d4b8cc8070b4ec5acf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeftLaneZebbraBlack
+    second: {fileID: 2100000, guid: 8971befcb0a18194bafa6d1cefe55a66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: LeftLaneZebbraWite
+    second: {fileID: 2100000, guid: f91d9c69255b61c4ab9e2ea0e88ec8cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleDoubleLeftSolidLine
+    second: {fileID: 2100000, guid: 8f54a0933298fd34b830c9ae5e82ecac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleDoubleLine
+    second: {fileID: 2100000, guid: 16f5748bbc7fb3c43b1d6461f6871bee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleDoubleRightSolidLine
+    second: {fileID: 2100000, guid: 33d3a25287d6d5d4da6ef590bc848c8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleLine
+    second: {fileID: 2100000, guid: 4c7cfa5e29fa4ff4a80fdd67a2abdf16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleLineNone
+    second: {fileID: 2100000, guid: 0e0ef963df04fa84f8909d84f48ba2ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleLineShort
+    second: {fileID: 2100000, guid: 4f57ac31a1298f74499a49590e83e62a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MiddleLineZebbra
+    second: {fileID: 2100000, guid: 3b69177f4f0e2784bae1c63a5e8efe3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: MitteUeber
+    second: {fileID: 2100000, guid: c02665dec45a329479229aefc5def8e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OutJunktion
+    second: {fileID: 2100000, guid: 5e7807963358bdc4282af9a067b5a691, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: OuterLine
+    second: {fileID: 2100000, guid: 021cddefded52ab4dbddcc754a20157a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parking
+    second: {fileID: 2100000, guid: 96572992fd2fd5d4f94d8060bd83fbe5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ParkingNone
+    second: {fileID: 2100000, guid: c28f26ae0370565499b8c670e778d39a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RightLaneZebbraBlack
+    second: {fileID: 2100000, guid: 19cf6fcba85c00d49b2daddabb7a90be, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RightLaneZebbraWite
+    second: {fileID: 2100000, guid: a9a8bd03b59db854090aa8982f1f83f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadLeft
+    second: {fileID: 2100000, guid: 24d8aa6552682dc49ae68f0573048eb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadLeft30
+    second: {fileID: 2100000, guid: 282d4e1c3c5e40a409b2a16559eee0d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadLeft30End
+    second: {fileID: 2100000, guid: 80f72d4d946696e43acebf78ae9dc197, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadLeftZebbraBlack
+    second: {fileID: 2100000, guid: 3305ac0854998d34587605f0d00b3c90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadLeftZebbraWite
+    second: {fileID: 2100000, guid: 0fc3eb42c416c9a4dbb198106b986936, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadRight
+    second: {fileID: 2100000, guid: b251a8797c2e08d428cc4cf3e7a30d27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadRight30
+    second: {fileID: 2100000, guid: 84187eba457c52946ab56bc4e2ccee55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadRight30End
+    second: {fileID: 2100000, guid: 1a18d2a9f69b67c4d8eee7becc258d4c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadRightZebbraBlack
+    second: {fileID: 2100000, guid: 40665169a0ca2e24c88403a67894a049, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadRightZebbraWite
+    second: {fileID: 2100000, guid: fc517a48337e6824ba542b78d2534537, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadUebergangLeft
+    second: {fileID: 2100000, guid: 63ab5b2a9c1030f48bf780e822ff8e38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RoadUebergangRight
+    second: {fileID: 2100000, guid: df642ea478cc9034e9943b5986aa5aab, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SideGround
+    second: {fileID: 2100000, guid: d153b37d42b1daf4aafd1b60afe86e3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SignGray
+    second: {fileID: 2100000, guid: 7ca801c23684f154f9a6cc2306d08255, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SignPoleGray
+    second: {fileID: 2100000, guid: ada3ec57aff771444a411eb63efc90a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Startline
+    second: {fileID: 2100000, guid: 91166072e03e64645b2327429dc24f6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: StopLine1
+    second: {fileID: 2100000, guid: 128cdc7a169ab4942b71c1439d7888d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: StopLine2
+    second: {fileID: 2100000, guid: 57e0f6eb4c4af8b4db0240d80881f16d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Strichmuster1
+    second: {fileID: 2100000, guid: 0710eaa1d033de5438fcae9275120a2a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Strichmuster2
+    second: {fileID: 2100000, guid: 89485ed9de433b04c8e0656ad900c389, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsign30
+    second: {fileID: 2100000, guid: 0fc154f03cd4d6e4b83aa88c1a21b251, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsign30end
+    second: {fileID: 2100000, guid: 555dfe86053536b49af99dedd82c9a55, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsigncrosswalk
+    second: {fileID: 2100000, guid: 20de3d77f3b85c948ab53da532642241, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsignexpress
+    second: {fileID: 2100000, guid: 8580662b663e6a14385cb75a1e3225c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsignexpressend
+    second: {fileID: 2100000, guid: ed7dc9798a37190498c2df0e82864c1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: imgsignparking
+    second: {fileID: 2100000, guid: 67eebf26f6fe45a4c9ec564aad807ae4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signbarredarrow
+    second: {fileID: 2100000, guid: ad4da4d5852b78c41b4f8d3b909e3ae7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signdownhill
+    second: {fileID: 2100000, guid: 0260f3756ab78ea4e8b272f4e71c15ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signnopassing
+    second: {fileID: 2100000, guid: 8f74a07861dd7454da7bd519a806adb5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signnopassingend
+    second: {fileID: 2100000, guid: 2a977b8e855369e4fb3e92d9b5783cc9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signnrow
+    second: {fileID: 2100000, guid: 89838271e97653e459c2cecd450d0e2b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signrow
+    second: {fileID: 2100000, guid: 1c1f5bdd0d0df904eaef9e0eb1e926e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signsharpturnmulti
+    second: {fileID: 2100000, guid: 38a8e130aa479a2449686f1643bdc6cc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signsidearrow
+    second: {fileID: 2100000, guid: bc78c2f116e87274cae164d1173e3ea9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signsinglesharpturn
+    second: {fileID: 2100000, guid: 7643175be75ca0c4e933c96b5280bfb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: signuphill
+    second: {fileID: 2100000, guid: 47f12db9c178d1c4a8c8256462278313, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: stopsign
+    second: {fileID: 2100000, guid: ba0a9de06d75aec45b29a7c45df41f45, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 0.1
+    meshCompression: 0
+    addColliders: 1
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

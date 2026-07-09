@@ -1,0 +1,7 @@
+.unity-composite-field__input {
+    padding: 0px;
+}
+
+.unity-composite-field {
+    margin: 0px 0px 0px var(--simulator-margin);
+}

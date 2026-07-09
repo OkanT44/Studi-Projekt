@@ -1,0 +1,74 @@
+.unity-collection-view .unity-scroll-view {
+    background-color: var(--simulator-background-tertiary-color);
+}
+
+.unity-collection-view__item--alternative-background {
+    background-color: var(--simulator-background-almost-transparent-color);
+}
+
+.unity-collection-view__item:enabled:hover {
+    background-color: var(--simulator-background-hover-color);
+}
+
+.unity-collection-view__item {
+    padding: var(--simulator-padding);
+}
+
+.unity-collection-view__reorderable-item:enabled:hover {
+    background-color: var(--simulator-background-hover-color);
+}
+
+.unity-collection-view__item--selected {
+    background-color: var(--simulator-background-focus-color);
+}
+
+.unity-collection-view__item--selected:enabled:hover {
+    background-color: var(--simulator-background-hover-color);
+}
+
+.unity-collection-view {
+    min-height: 40px;
+    max-height: 4000px;
+    margin: var(--simulator-margin);
+}
+
+.unity-collection-view__scroll-view {
+    flex-grow: 1;
+}
+
+.unity-collection-view__background-fill {
+    height: 0px;
+    min-height: 0px;
+    max-height: 0px;
+}
+
+.unity-collection-view--with-border {
+    border-width: 1px;
+    padding-right: var(--simulator-padding);
+    border-color: var(--simulator-border-color);
+}
+
+.unity-collection-view__item.unity-collection-view__item--drag-hover {
+    background-color: red;
+}
+
+.unity-collection-view:focus .unity-collection-view__item--selected.unity-collection-view__item--drag-hover {
+    background-color: red;
+}
+
+.unity-collection-view__drag-hover-bar {
+    position: absolute;
+    height: 2px;
+    background-color: red;
+}
+
+.unity-collection-view__drag-hover-marker {
+    position: absolute;
+    height: 6px;
+    width: 6px;
+    top: -2px;
+    border-color: red;
+    border-radius: 3px;
+    border-width: 2px;
+    background-color: red;
+}

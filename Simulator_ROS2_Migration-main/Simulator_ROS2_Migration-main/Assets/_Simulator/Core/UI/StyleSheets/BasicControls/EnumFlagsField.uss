@@ -1,0 +1,40 @@
+.simulator-enum-flags-field__input {
+    border-radius: 0px;
+    -unity-text-align: middle-left;
+    flex: 1 0 auto;
+    overflow: hidden;
+    white-space: nowrap;
+    background-color: var(--simulator-convex-control-color);
+    border-color: var(--simulator-convex-control-border-color);
+    border-width: 1px;
+    flex-direction: row;
+    padding-left: 6px;
+}
+
+.simulator-enum-flags-field__arrow {
+    background-image: url("../../../Art/Textures/Icons/dropdown-arrow.asset");
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    width: 10px;
+    height: 10px;
+    margin-right: 6px;
+    align-self: center;
+}
+
+.simulator-enum-flags-field__text {
+    overflow: hidden;
+    -unity-text-align: middle-left;
+    white-space: nowrap;
+    flex-grow: 1;
+}
+
+/* Styling possible interactions correctly in all cases is not possible at the moment:
+       - https://forum.unity.com/threads/cannot-style-simulator-enum-flags-field__input-hover-because-pickingmode-equals-ignore.1457968/ */
+.simulator-enum-flags-field__label:enabled:hover>.simulator-enum-flags-field__input,
+.simulator-enum-flags-field:enabled:hover>.simulator-enum-flags-field__input {
+    background-color: var(--simulator-convex-control-hover-color);
+}
+
+.simulator-enum-flags-field__label:enabled,
+.simulator-enum-flags-field:enabled {
+    cursor: var(--simulator-link-cursor);
+}

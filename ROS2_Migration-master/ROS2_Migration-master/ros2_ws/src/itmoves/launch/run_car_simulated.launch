@@ -1,0 +1,21 @@
+<launch>
+  <!-- Sets the ROSCONSOLE_CONFIG_FILE to activate more detailed DEBUG information - more information how to use it see rosconsole.config -->
+  <env name="ROSCONSOLE_CONFIG_FILE"   value="$(find itmoves)/config/rosconsole.config"/>
+  <!-- Adds the node from which the ROS_INFO etc. is beeing sent from. If you are interested in filename and line number of ROS_INFO etc. check ${file} and ${line} -->
+  <env name="ROSCONSOLE_FORMAT" value="[${severity}] [${time}] [${node}] : ${message}"/>
+  <param name="ITMOVES_SIMULATOR" type="bool" value="true"/>
+  <param name="use_sim_time"      type="bool" value="true"/>
+
+  <include file="$(find ros_tcp_endpoint)/launch/endpoint.launch">
+      <arg name="tcp_ip"      value="0.0.0.0"/>
+      <arg name="tcp_port"    value="$(optenv ITMOVES_SIMULATOR_PORT 10000)"/>
+  </include>
+
+  <node name="Preprocessing" pkg="preprocessing" type="preprocessing" args="-p /root/autosoftware/Orin_Platform/src/preprocessing/Calib_Basler_Simulated.json" respawn="True" output="screen"/>
+  <node name="DataIO" pkg="dataio" type="dataio_simulated" output="screen"/>
+  <node name="LaneDetect" pkg="lanedetect" type="lanedetect" />
+  <node name="Spurerkennung" pkg="spurerkennung" type="spurerkennung_node" />
+  <node name="SteeringController" pkg="steeringcontroller" type="steeringcontroller" />
+  <node name="VelocityController" pkg="velocitycontroller" type="velocitycontroller" />
+</launch>
+ 

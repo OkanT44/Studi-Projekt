@@ -1,0 +1,52 @@
+.unity-base-text-field__input {
+    border-radius: 0px;
+    padding: var(--simulator-padding);
+    cursor: initial;
+    -unity-overflow-clip-box: content-box;
+    flex: 1 1 auto;
+    background-color: var(--simulator-concave-control-color);
+    border-color: var(--simulator-concave-control-border-color);
+    border-width: 1px;
+    --unity-sync-text-editor-engine: true;
+}
+
+.unity-base-text-field__input:enabled:hover {
+    background-color: var(--simulator-concave-control-hover-color);
+}
+
+.unity-base-text-field {
+    white-space: nowrap;
+    --unity-selection-color: var(--simulator-text-selection-color);
+    --unity-cursor-color: var(--simulator-text-color);
+}
+
+.unity-base-text-field__input--single-line {
+    overflow: scroll;
+    flex-direction: row;
+    -unity-text-align: middle-left;
+    flex-shrink: 1;
+}
+
+.unity-base-text-field__input--multiline {
+    -unity-text-align: upper-left;
+    overflow: scroll;
+    flex-direction: row;
+    align-self: flex-start;
+    flex-shrink: 1;
+}
+
+.unity-base-text-field__input--multiline--scroll-view {
+    -unity-text-align: upper-left;
+}
+
+.unity-base-text-field__multiline-container {
+    flex-direction: column;
+    flex-grow: 1;
+    flex-shrink: 0;
+    overflow: scroll;
+    align-self: flex-start;
+}
+
+.unity-text-element--inner-input-field-component:enabled {
+    cursor: var(--simulator-beam-cursor);
+}

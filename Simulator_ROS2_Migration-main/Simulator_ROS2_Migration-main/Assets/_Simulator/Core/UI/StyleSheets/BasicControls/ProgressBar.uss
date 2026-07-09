@@ -1,0 +1,38 @@
+.unity-progress-bar__progress {
+    background-image: none;
+    position: absolute;
+    margin: var(--simulator-margin);
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    background-color: var(--simulator-convex-control-color);
+}
+
+.unity-progress-bar {
+    flex-shrink: 0;
+    padding: 0px;
+    margin: var(--simulator-margin);
+}
+
+.unity-progress-bar__container {
+    min-height: 24px;
+    max-height: 24px;
+}
+
+.unity-progress-bar__background {
+    border-width: 1px;
+    background-color: var(--simulator-concave-control-color);
+    border-color: var(--simulator-concave-control-border-color);
+    flex-grow: 1;
+}
+
+.unity-progress-bar__title-container {
+    flex-direction: row;
+    justify-content: center;
+    flex-grow: 1;
+}
+
+.unity-progress-bar__title {
+    padding: 10px 12px;
+    -unity-text-align: middle-center;
+}

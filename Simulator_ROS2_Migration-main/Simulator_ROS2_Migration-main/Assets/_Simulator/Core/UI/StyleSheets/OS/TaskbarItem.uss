@@ -1,0 +1,15 @@
+#simulator-taskbar-item__button {
+    background-color: transparent;
+    border-width: 0;
+    margin: 6px;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    align-self: center;
+    -unity-background-scale-mode: scale-to-fit;
+    width: 32px;
+    height: 32px;
+}
+
+#simulator-taskbar-item__button:hover {
+    -unity-background-image-tint-color: var(--simulator-text-hover-color);
+}

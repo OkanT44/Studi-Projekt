@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:TextField label="Image:" value="simulator:latest" name="simulator-docker__image" tooltip="Image tag used to create the container." />
+    <ui:IntegerField label="Port:" value="10000" name="simulator-docker__port" tooltip="Port exposed to the host system." />
+    <ui:Button text="Start Container" name="simulator-docker__start-container" />
+    <ui:ScrollView>
+        <ui:Label name="simulator-docker__status" enable-rich-text="true" style="white-space: normal;" />
+    </ui:ScrollView>
+</ui:UXML>

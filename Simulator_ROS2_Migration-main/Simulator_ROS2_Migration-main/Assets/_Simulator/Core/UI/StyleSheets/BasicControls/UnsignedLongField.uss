@@ -1,0 +1,3 @@
+.unity-unsigned-long-field__label:enabled {
+    cursor: var(--simulator-horizontal-resize-cursor);
+}

@@ -1,0 +1,97 @@
+.unity-foldout__input {
+    background-color: var(--simulator-convex-control-color);
+    border-color: var(--simulator-convex-control-border-color);
+    border-width: 1px;
+}
+
+.unity-foldout__text:enabled {
+    cursor: var(--simulator-link-cursor);
+}
+
+.unity-foldout__input:enabled:hover {
+    background-color: var(--simulator-convex-control-hover-color);
+}
+
+.unity-foldout>.unity-toggle:enabled:hover>.unity-toggle__input>.unity-toggle__checkmark {
+    background-color: transparent;
+}
+
+.unity-foldout>.unity-toggle>.unity-toggle__input:checked>.unity-toggle__checkmark {
+    background-image: url("../../../Art/Textures/Icons/arrow-down.asset");
+}
+
+.unity-foldout__input>.unity-toggle__checkmark {
+    background-color: transparent;
+    border-color: transparent;
+    border-width: 0px;
+    background-image: url("../../../Art/Textures/Icons/arrow-right.asset");
+    -unity-background-image-tint-color: var(--simulator-text-color);
+    width: 22px;
+    height: 22px;
+}
+
+.unity-foldout__content {
+    margin: var(--simulator-margin) var(--simulator-margin) var(--simulator-margin) 32px;
+    background-color: var(--simulator-background-primary-color);
+    border-color: var(--simulator-border-color);
+    border-width: 1px;
+    overflow: hidden;
+}
+
+.unity-foldout .unity-base-field__label {
+    min-width: 135px;
+}
+
+.unity-inspector-element .unity-foldout__toggle {
+    margin-left: -15px;
+}
+
+.unity-foldout--depth-1>.unity-base-field>.unity-base-field__label {
+    margin-right: -13px;
+    padding-right: 15px;
+}
+
+.unity-foldout--depth-1>.unity-property-field>.unity-base-field>.unity-base-field__label {
+    margin-right: -13px;
+    padding-right: 15px;
+}
+
+.unity-foldout--depth-2>.unity-base-field>.unity-base-field__label {
+    margin-right: -28px;
+    padding-right: 30px;
+}
+
+.unity-foldout--depth-2>.unity-property-field>.unity-base-field>.unity-base-field__label {
+    margin-right: -28px;
+    padding-right: 30px;
+}
+
+.unity-foldout--depth-3>.unity-base-field>.unity-base-field__label {
+    margin-right: -43px;
+    padding-right: 45px;
+}
+
+.unity-foldout--depth-3>.unity-property-field>.unity-base-field>.unity-base-field__label {
+    margin-right: -43px;
+    padding-right: 45px;
+}
+
+.unity-foldout--depth-4>.unity-base-field>.unity-base-field__label {
+    margin-right: -58px;
+    padding-right: 60px;
+}
+
+.unity-foldout--depth-4>.unity-property-field>.unity-base-field>.unity-base-field__label {
+    margin-right: -58px;
+    padding-right: 60px;
+}
+
+.unity-foldout--depth-max>.unity-base-field>.unity-base-field__label {
+    margin-right: -73px;
+    padding-right: 75px;
+}
+
+.unity-foldout--depth-max>.unity-property-field>.unity-base-field>.unity-base-field__label {
+    margin-right: -73px;
+    padding-right: 75px;
+}

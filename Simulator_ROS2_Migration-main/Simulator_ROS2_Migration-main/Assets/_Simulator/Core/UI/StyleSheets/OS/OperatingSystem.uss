@@ -1,0 +1,10 @@
+#simulator-operating-system__desktop {
+    flex-grow: 1;
+}
+
+#simulator-operating-system__taskbar {
+    background-color: var(--simulator-background-primary-color);
+    flex-direction: row;
+    border-top-width: 1px;
+    border-color: var(--simulator-border-color);
+}

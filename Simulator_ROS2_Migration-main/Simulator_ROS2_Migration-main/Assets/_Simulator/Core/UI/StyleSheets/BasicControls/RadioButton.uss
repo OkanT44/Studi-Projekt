@@ -1,0 +1,49 @@
+.unity-radio-button__label {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.unity-radio-button__input {
+    flex-direction: row;
+    flex-basis: auto;
+}
+
+.unity-radio-button__label:enabled,
+.unity-radio-button__input:enabled,
+.unity-radio-button__text:enabled {
+    cursor: var(--simulator-link-cursor);
+}
+
+.unity-radio-button__checkmark-background {
+    padding-top: 5px;
+    width: 24px;
+    height: 24px;
+    border-radius: 12px;
+    background-color: var(--simulator-concave-control-color);
+    border-color: var(--simulator-concave-control-border-color);
+    border-width: 1px;
+    flex: 0 0 auto;
+    align-self: center;
+}
+
+.unity-radio-button__checkmark {
+    width: 12px;
+    height: 12px;
+    border-radius: 6px;
+    background-color: var(--simulator-text-color);
+    flex: 0 0 auto;
+    align-self: center;
+}
+
+.unity-radio-button>.unity-radio-button__input:enabled:hover>.unity-radio-button__checkmark-background {
+    background-color: var(--simulator-concave-control-hover-color);
+}
+
+.unity-radio-button__text {
+    margin-left: 6px;
+    align-self: center;
+}
+
+.unity-radio-button-group {
+    flex-shrink: 0;
+}
