@@ -3,7 +3,7 @@ set -euo pipefail
 
 # -------- Config --------
 ROS_DISTRO="${ROS_DISTRO:-humble}"
-IGNORE_PKGS=(lanedetect_arm64)
+IGNORE_PKGS=()
 
 # Use /tmp on Docker Desktop / Windows mounts to avoid CRLF + broken .dsv artifacts
 TMP_BUILD_BASE="/tmp/colcon_build"
@@ -15,8 +15,6 @@ is_windows_like_mount() {
   # Docker Desktop / WSL-ish kernels typically contain "microsoft" in /proc/version
   grep -qi microsoft /proc/version 2>/dev/null
 }
-
-join_by() { local IFS="$1"; shift; echo "$*"; }
 
 safe_source_setup() {
   local setup_file="$1"
@@ -49,7 +47,13 @@ if is_windows_like_mount || [[ -n "${DOCKER_DESKTOP:-}" ]]; then
   USE_TMP=true
 fi
 
-IGNORE_ARG=(--packages-ignore "$(join_by " " "${IGNORE_PKGS[@]}")")
+IGNORE_ARG=()
+if [[ ${#IGNORE_PKGS[@]} -gt 0 ]]; then
+  # Each package name must be its own argument -- colcon's --packages-ignore
+  # takes nargs='+', so a single joined "pkgA pkgB" string would be treated
+  # as one (nonexistent) package name instead of two separate ones.
+  IGNORE_ARG=(--packages-ignore "${IGNORE_PKGS[@]}")
+fi
 
 # -------- Build --------
 if $USE_TMP; then

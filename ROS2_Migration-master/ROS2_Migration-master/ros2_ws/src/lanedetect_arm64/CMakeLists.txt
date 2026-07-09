@@ -41,16 +41,10 @@ include_directories(
   ${OpenCV_INCLUDE_DIRS}
 )
 
-# --- Collect extra sources like ROS1 did ---
-file(GLOB ${PROJECT_NAME}_C_SOURCES  RELATIVE ${PROJECT_SOURCE_DIR} ${PROJECT_SOURCE_DIR}/*.c)
-file(GLOB ${PROJECT_NAME}_CPP_SOURCES RELATIVE ${PROJECT_SOURCE_DIR} ${PROJECT_SOURCE_DIR}/*.cpp)
-
-# NOTE: Your ROS2 sources are in src/, but the ROS1 file globbed project root.
-# We'll follow your ROS1 schema, but adapted to your folder layout:
-file(GLOB ${PROJECT_NAME}_SRC_C   RELATIVE ${PROJECT_SOURCE_DIR} ${PROJECT_SOURCE_DIR}/src/*.c)
-file(GLOB ${PROJECT_NAME}_SRC_CPP RELATIVE ${PROJECT_SOURCE_DIR} ${PROJECT_SOURCE_DIR}/src/*.cpp)
-
 # --- Executable (node) ---
+# Source list is explicit (not globbed): this is fixed, MATLAB-Coder-generated
+# code, so a deterministic list is preferable to file(GLOB ...), which doesn't
+# reliably retrigger CMake's configure step when files are added/removed.
 add_executable(${PROJECT_NAME}_node
   src/ert_main.cpp
   src/Spurerkennung.cpp
@@ -62,10 +56,6 @@ add_executable(${PROJECT_NAME}_node
   src/slros_busmsg_conversion.cpp
   src/slros_initialize.cpp
   src/slros_generic_param.cpp
-  ${${PROJECT_NAME}_C_SOURCES}
-  ${${PROJECT_NAME}_CPP_SOURCES}
-  ${${PROJECT_NAME}_SRC_C}
-  ${${PROJECT_NAME}_SRC_CPP}
 )
 
 # --- Include dirs on target (recommended in ROS2) ---
